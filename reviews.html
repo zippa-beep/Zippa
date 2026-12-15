@@ -80,12 +80,7 @@ a:focus-visible,button:focus-visible{outline:3px solid #8D9FB5;outline-offset:3p
 <section style="padding:0 24px 24px">
 <div style="max-width:1200px;margin:0 auto;display:flex;flex-direction:column;gap:28px">
 <p style="margin:0;padding:12px 18px;border:1.5px dashed #8D9FB5;border-radius:16px;font-size:15px;color:#4D576C">The reviews below are sample text to show the layout. Replace them with real customer reviews before launch.</p>
-<div style="display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:16px">
-<div id="chips" role="group" aria-label="Filter reviews" style="display:flex;flex-wrap:wrap;gap:10px">
 
-</div>
-<p style="margin:0;font-size:15px;color:#4D576C">Showing <span id="count">9</span> sample reviews</p>
-</div>
 </div>
 </section>
 
@@ -101,7 +96,7 @@ a:focus-visible,button:focus-visible{outline:3px solid #8D9FB5;outline-offset:3p
 <h2 style="font-size:clamp(34px,4.4vw,58px);line-height:1.06;letter-spacing:-.015em;color:#F2D56B">Got a Zippa? Tell us how you use it.</h2>
 <p style="margin:0;font-size:20px;color:#D8C7AD;max-width:560px">Your review helps the next person find the cover they'll love.</p>
 </div>
-<a class="btn" href="index.html#designs" style="display:inline-flex;align-items:center;justify-content:center;min-height:58px;padding:0 40px;border-radius:999px;background:#F2D56B;color:#1D2B48;font-weight:700;font-size:18px;text-decoration:none">Write a review</a>
+<a class="btn" href="https://forms.gle/NYzy5wDXSqqhmkuLA" target="_blank" rel="noopener" style="display:inline-flex;align-items:center;justify-content:center;min-height:58px;padding:0 40px;border-radius:999px;background:#F2D56B;color:#1D2B48;font-weight:700;font-size:18px;text-decoration:none">Write a review</a>
 </div>
 </section>
 
@@ -145,34 +140,14 @@ var REVIEWS = [
   { tag: "Gifts", quote: "Ordered Night Sky for my husband and Lemon Drop for me. Lovely to see something so practical that is also sweet." },
   { tag: "Cafés", quote: "Restaurants, coffee shops, public toilets. My bag stays off the floor. Simple as that." }
 ];
-var TAGS = ["All", "Commuters", "Cafés", "Travel", "Gifts"];
 var BGS = ["rgba(216,199,173,.55)", "rgba(141,159,181,.45)", "rgba(242,213,107,.55)"];
-var filter = "All";
-var chipsEl = document.getElementById("chips");
 var listEl = document.getElementById("list");
-var countEl = document.getElementById("count");
-function render() {
-  chipsEl.innerHTML = "";
-  TAGS.forEach(function (t) {
-    var b = document.createElement("button");
-    b.type = "button";
-    b.textContent = t;
-    b.setAttribute("aria-pressed", String(t === filter));
-    b.style.cssText = "min-height:44px;padding:0 22px;border-radius:999px;font-family:inherit;font-size:16px;font-weight:700;cursor:pointer;" +
-      (t === filter ? "background:#1D2B48;color:#F7F2E9;border:2px solid #1D2B48" : "background:transparent;color:#1D2B48;border:2px solid #D8C7AD");
-    b.addEventListener("click", function () { filter = t; render(); });
-    chipsEl.appendChild(b);
-  });
-  var shown = REVIEWS.filter(function (r) { return filter === "All" || r.tag === filter; });
-  listEl.innerHTML = shown.map(function (r, i) {
-    return '<figure class="rcard pop" style="break-inside:avoid;margin:0 0 24px;border-radius:28px;padding:30px;display:flex;flex-direction:column;gap:16px;color:#1D2B48;background:' + BGS[i % 3] + '">' +
-      '<div role="img" aria-label="5 out of 5 stars" style="display:flex;gap:2px">' + STAR + STAR + STAR + STAR + STAR + '</div>' +
-      '<blockquote class="serif" style="margin:0;font-size:21px;line-height:1.4">' + r.quote + '</blockquote>' +
-      '<figcaption style="font-size:15px;display:flex;flex-wrap:wrap;align-items:center;gap:8px 10px"><span style="padding:3px 10px;border-radius:999px;background:#F7F2E9;color:#1D2B48;font-weight:700;font-size:12px;letter-spacing:.06em;text-transform:uppercase">Sample</span><span style="padding:3px 10px;border-radius:999px;border:1.5px solid #1D2B48;font-weight:500;font-size:13px">' + r.tag + '</span><span>[First name], [Town]</span></figcaption></figure>';
-  }).join("");
-  countEl.textContent = shown.length;
-}
-render();
+listEl.innerHTML = REVIEWS.map(function (r, i) {
+  return '<figure class="rcard pop" style="break-inside:avoid;margin:0 0 24px;border-radius:28px;padding:30px;display:flex;flex-direction:column;gap:16px;color:#1D2B48;background:' + BGS[i % 3] + '">' +
+    '<div role="img" aria-label="5 out of 5 stars" style="display:flex;gap:2px">' + STAR + STAR + STAR + STAR + STAR + '</div>' +
+    '<blockquote class="serif" style="margin:0;font-size:21px;line-height:1.4">' + r.quote + '</blockquote>' +
+    '<figcaption style="font-size:15px;display:flex;flex-wrap:wrap;align-items:center;gap:8px 10px"><span style="padding:3px 10px;border-radius:999px;background:#F7F2E9;color:#1D2B48;font-weight:700;font-size:12px;letter-spacing:.06em;text-transform:uppercase">Sample</span><span>[First name], [Town]</span></figcaption></figure>';
+}).join("");
 </script>
 </body>
 </html>
