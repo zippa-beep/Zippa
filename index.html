@@ -1,0 +1,496 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<link rel="icon" type="image/png" href="favicon.png">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Zippa</title>
+<meta name="description" content="Zippa makes portable suction bag hooks with cute covers. Keep your bag off the floor and in sight.">
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&amp;family=Fraunces:opsz,wght@9..144,500;9..144,600;9..144,700&amp;display=swap" rel="stylesheet">
+<style>
+body{margin:0;background:#F7F2E9}
+h1,h2,h3{font-family:'Fraunces',Georgia,serif;font-weight:600;margin:0;text-wrap:balance}
+.serif{font-family:'Fraunces',Georgia,serif}
+a{color:inherit}
+a:focus-visible,button:focus-visible{outline:3px solid #8D9FB5;outline-offset:3px}
+.btn{transition:transform .2s ease,box-shadow .2s ease}
+.btn:hover{transform:translateY(-2px);box-shadow:0 8px 20px rgba(29,43,72,.18)}
+.navlink{text-decoration:none;font-weight:500;padding:8px 2px;border-bottom:2px solid transparent;transition:border-color .2s}
+.navlink:hover{border-bottom-color:#F2D56B}
+.card{transition:transform .25s ease,box-shadow .25s ease}
+.card:hover{transform:translateY(-6px);box-shadow:0 18px 36px rgba(29,43,72,.14)}
+.disc{transform-box:fill-box;transform-origin:center}
+.card:hover .disc{animation:wiggle .7s ease}
+@keyframes wiggle{0%,100%{transform:rotate(0)}25%{transform:rotate(-9deg)}75%{transform:rotate(9deg)}}
+@keyframes rise{from{opacity:0;transform:translateY(18px)}to{opacity:1;transform:none}}
+.a1{animation:rise .7s .05s ease backwards}
+.a2{animation:rise .7s .15s ease backwards}
+.a3{animation:rise .7s .25s ease backwards}
+.a4{animation:rise .7s .35s ease backwards}
+.a5{animation:rise .7s .45s ease backwards}
+@keyframes swing{0%,100%{transform:rotate(-3.5deg)}50%{transform:rotate(3.5deg)}}
+.swing{transform-origin:295px 241px;animation:swing 5s ease-in-out infinite}
+@keyframes floaty{0%,100%{transform:translateY(0)}50%{transform:translateY(-12px)}}
+.float{animation:floaty 6s ease-in-out infinite}
+.float2{animation:floaty 7s -2s ease-in-out infinite}
+.float3{animation:floaty 5.5s -3.5s ease-in-out infinite}
+@keyframes marquee{to{transform:translateX(-50%)}}
+.track{display:flex;width:max-content;animation:marquee 34s linear infinite}
+.chip{transition:transform .2s ease,background-color .2s ease}
+.chip:hover{transform:translateY(-3px);background-color:#F2D56B !important}
+@media (prefers-reduced-motion:reduce){*{animation:none !important;transition:none !important}}
+</style>
+</head>
+<body>
+<div style="background:#F7F2E9;color:#1D2B48;font-family:'DM Sans',system-ui,sans-serif;font-size:17px;line-height:1.55;width:100%;overflow-x:hidden">
+
+<header style="background:#F7F2E9">
+<div style="max-width:1200px;margin:0 auto;padding:20px 24px;display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:16px">
+<a href="index.html" style="display:flex;align-items:center;gap:10px;text-decoration:none;color:#1D2B48">
+<img src="logo-badge.png" alt="" width="54" height="54" style="display:block;width:54px;height:auto">
+<span class="serif" style="font-weight:700;font-size:30px;letter-spacing:-.01em">Zippa</span>
+</a>
+<nav style="display:flex;flex-wrap:wrap;align-items:center;gap:8px 28px">
+<a class="navlink" href="#how">How it works</a>
+<a class="navlink" href="#designs">Designs</a>
+<a class="navlink" href="reviews.html">Reviews</a>
+<a class="btn" href="#designs" style="display:inline-flex;align-items:center;justify-content:center;min-height:46px;padding:0 24px;border-radius:999px;background:#1D2B48;color:#F7F2E9;font-weight:700;text-decoration:none">Shop now</a>
+</nav>
+</div>
+</header>
+
+<section style="background:#F7F2E9;padding:24px 24px 80px">
+<div style="max-width:1200px;margin:0 auto;display:flex;flex-wrap:wrap;align-items:center;gap:48px">
+<div style="flex:1 1 440px;min-width:0;display:flex;flex-direction:column;gap:26px">
+<p class="a1" style="margin:0;font-size:14px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:#4D576C;display:flex;align-items:center;gap:10px"><span style="width:10px;height:10px;border-radius:50%;background:#F2D56B;display:inline-block"></span>Portable suction bag hooks</p>
+<h1 class="a2" style="font-size:clamp(44px,6vw,82px);line-height:1.02;letter-spacing:-.02em">Your bag deserves better than the <span style="background:linear-gradient(transparent 62%,#F2D56B 62%);padding:0 4px">floor.</span></h1>
+<p class="a3" style="margin:0;font-size:20px;max-width:520px;color:#4D576C">Zippa is a pocket-sized suction hook that sticks to tables and walls. Hang your bag up to keep it clean, keep it in sight, and make it a little harder to steal.</p>
+<div class="a4" style="display:flex;flex-wrap:wrap;gap:14px">
+<a class="btn" href="#designs" style="display:inline-flex;align-items:center;justify-content:center;min-height:54px;padding:0 32px;border-radius:999px;background:#1D2B48;color:#F7F2E9;font-weight:700;font-size:17px;text-decoration:none">Shop designs</a>
+<a class="btn" href="reviews.html" style="display:inline-flex;align-items:center;justify-content:center;min-height:54px;padding:0 32px;border-radius:999px;border:2px solid #1D2B48;color:#1D2B48;font-weight:700;font-size:17px;text-decoration:none">Read reviews</a>
+</div>
+<ul class="a5" style="list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;gap:10px">
+<li style="padding:8px 16px;border:1.5px solid #D8C7AD;border-radius:999px;font-size:15px;font-weight:500">Pocket-sized</li>
+<li style="padding:8px 16px;border:1.5px solid #D8C7AD;border-radius:999px;font-size:15px;font-weight:500">Sticks to tables and walls</li>
+<li style="padding:8px 16px;border:1.5px solid #D8C7AD;border-radius:999px;font-size:15px;font-weight:500">Cute covers to collect</li>
+</ul>
+</div>
+<div style="flex:1 1 400px;min-width:0;max-width:560px;margin:0 auto">
+<svg viewBox="0 0 560 560" role="img" aria-label="A Zippa daisy hook on a wall holding a navy tote bag" style="width:100%;height:auto;display:block">
+<rect x="20" y="20" width="520" height="520" rx="40" fill="#D8C7AD"></rect>
+<circle cx="420" cy="150" r="104" fill="#8D9FB5" opacity=".5"></circle>
+<ellipse cx="300" cy="522" rx="92" ry="10" fill="#1D2B48" opacity=".14"></ellipse>
+
+<g transform="translate(110 132) scale(.75) translate(-60 -62)"><g class="float">
+<circle cx="60" cy="62" r="52" fill="#F7F2E9" fill-opacity=".75" stroke="#F7F2E9" stroke-width="2"></circle>
+<circle cx="60" cy="62" r="40" fill="#1D2B48"></circle>
+<circle cx="56" cy="60" r="17" fill="#C5A76B"></circle>
+<circle cx="64" cy="55" r="15" fill="#1D2B48"></circle>
+<path d="M80 47 L81.5 50.5 L85 52 L81.5 53.5 L80 57 L78.5 53.5 L75 52 L78.5 50.5Z" fill="#F2D56B"></path>
+<path d="M76 76 L77.2 78.8 L80 80 L77.2 81.2 L76 84 L74.8 81.2 L72 80 L74.8 78.8Z" fill="#F2D56B"></path>
+</g></g>
+
+<g transform="translate(466 372) scale(.65) translate(-60 -62)"><g class="float2">
+<circle cx="60" cy="62" r="52" fill="#F7F2E9" fill-opacity=".75" stroke="#F7F2E9" stroke-width="2"></circle>
+<circle cx="60" cy="62" r="40" fill="#F2D56B"></circle>
+<g stroke="#C5A76B" stroke-width="4" stroke-linecap="round">
+<line x1="60" y1="30" x2="60" y2="40"></line>
+<line x1="60" y1="30" x2="60" y2="40" transform="rotate(45 60 62)"></line>
+<line x1="60" y1="30" x2="60" y2="40" transform="rotate(90 60 62)"></line>
+<line x1="60" y1="30" x2="60" y2="40" transform="rotate(135 60 62)"></line>
+<line x1="60" y1="30" x2="60" y2="40" transform="rotate(180 60 62)"></line>
+<line x1="60" y1="30" x2="60" y2="40" transform="rotate(225 60 62)"></line>
+<line x1="60" y1="30" x2="60" y2="40" transform="rotate(270 60 62)"></line>
+<line x1="60" y1="30" x2="60" y2="40" transform="rotate(315 60 62)"></line>
+</g>
+<circle cx="60" cy="62" r="16" fill="#F7F2E9"></circle>
+<circle cx="54" cy="60" r="2" fill="#1D2B48"></circle><circle cx="66" cy="60" r="2" fill="#1D2B48"></circle>
+<path d="M54 67 Q60 72 66 67" fill="none" stroke="#1D2B48" stroke-width="2" stroke-linecap="round"></path>
+</g></g>
+
+<g transform="translate(96 428) scale(.6) translate(-60 -62)"><g class="float3">
+<circle cx="60" cy="62" r="52" fill="#F7F2E9" fill-opacity=".75" stroke="#F7F2E9" stroke-width="2"></circle>
+<circle cx="60" cy="62" r="40" fill="#1D2B48"></circle>
+<circle cx="60" cy="51" r="9" fill="#F2D56B"></circle><circle cx="70.5" cy="58.6" r="9" fill="#F2D56B"></circle><circle cx="66.5" cy="70.9" r="9" fill="#F2D56B"></circle><circle cx="53.5" cy="70.9" r="9" fill="#F2D56B"></circle><circle cx="49.5" cy="58.6" r="9" fill="#F2D56B"></circle>
+<circle cx="60" cy="62" r="5" fill="#C5A76B"></circle>
+</g></g>
+
+<g class="swing">
+<path d="M240 334 L295 241 L350 334" fill="none" stroke="#F2D56B" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"></path>
+<rect x="205" y="326" width="180" height="176" rx="22" fill="#1D2B48"></rect>
+<rect x="205" y="326" width="180" height="30" rx="14" fill="#F7F2E9" fill-opacity=".12"></rect>
+<rect x="236" y="394" width="118" height="64" rx="12" fill="none" stroke="#C5A76B" stroke-width="2.5" stroke-dasharray="6 5"></rect>
+<circle cx="295" cy="426" r="5" fill="#F2D56B"></circle>
+</g>
+
+<path d="M280 190 L280 236 a15 15 0 0 0 30 0 L310 226" fill="none" stroke="#1D2B48" stroke-width="11" stroke-linecap="round" stroke-linejoin="round"></path>
+<g transform="translate(280 150) scale(1.2) translate(-60 -62)">
+<circle cx="60" cy="62" r="52" fill="#F7F2E9" fill-opacity=".8" stroke="#F7F2E9" stroke-width="2"></circle>
+<circle cx="60" cy="62" r="40" fill="#8D9FB5"></circle>
+<g fill="#F7F2E9">
+<ellipse cx="60" cy="46" rx="6" ry="12"></ellipse>
+<ellipse cx="60" cy="46" rx="6" ry="12" transform="rotate(45 60 62)"></ellipse>
+<ellipse cx="60" cy="46" rx="6" ry="12" transform="rotate(90 60 62)"></ellipse>
+<ellipse cx="60" cy="46" rx="6" ry="12" transform="rotate(135 60 62)"></ellipse>
+<ellipse cx="60" cy="46" rx="6" ry="12" transform="rotate(180 60 62)"></ellipse>
+<ellipse cx="60" cy="46" rx="6" ry="12" transform="rotate(225 60 62)"></ellipse>
+<ellipse cx="60" cy="46" rx="6" ry="12" transform="rotate(270 60 62)"></ellipse>
+<ellipse cx="60" cy="46" rx="6" ry="12" transform="rotate(315 60 62)"></ellipse>
+</g>
+<circle cx="60" cy="62" r="7" fill="#F2D56B"></circle>
+</g>
+</svg>
+</div>
+</div>
+</section>
+
+<div style="background:#1D2B48;color:#F7F2E9;overflow:hidden;padding:18px 0" aria-hidden="true">
+<div class="track">
+<div style="display:flex;align-items:center;gap:40px;padding-right:40px;flex-shrink:0;font-family:'Fraunces',Georgia,serif;font-size:26px;font-weight:500;white-space:nowrap">
+<span>Off the floor</span><span style="width:9px;height:9px;border-radius:50%;background:#F2D56B;display:inline-block"></span>
+<span>In your sight</span><span style="width:9px;height:9px;border-radius:50%;background:#F2D56B;display:inline-block"></span>
+<span>Cute by design</span><span style="width:9px;height:9px;border-radius:50%;background:#F2D56B;display:inline-block"></span>
+<span>Pocket-sized</span><span style="width:9px;height:9px;border-radius:50%;background:#F2D56B;display:inline-block"></span>
+<span>Table or wall</span><span style="width:9px;height:9px;border-radius:50%;background:#F2D56B;display:inline-block"></span>
+</div>
+<div style="display:flex;align-items:center;gap:40px;padding-right:40px;flex-shrink:0;font-family:'Fraunces',Georgia,serif;font-size:26px;font-weight:500;white-space:nowrap">
+<span>Off the floor</span><span style="width:9px;height:9px;border-radius:50%;background:#F2D56B;display:inline-block"></span>
+<span>In your sight</span><span style="width:9px;height:9px;border-radius:50%;background:#F2D56B;display:inline-block"></span>
+<span>Cute by design</span><span style="width:9px;height:9px;border-radius:50%;background:#F2D56B;display:inline-block"></span>
+<span>Pocket-sized</span><span style="width:9px;height:9px;border-radius:50%;background:#F2D56B;display:inline-block"></span>
+<span>Table or wall</span><span style="width:9px;height:9px;border-radius:50%;background:#F2D56B;display:inline-block"></span>
+</div>
+</div>
+</div>
+
+<section style="padding:96px 24px 40px">
+<div style="max-width:1200px;margin:0 auto;display:flex;flex-direction:column;gap:48px">
+<div style="display:flex;flex-direction:column;gap:14px;max-width:720px">
+<p style="margin:0;font-size:14px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:#4D576C">Why Zippa</p>
+<h2 style="font-size:clamp(34px,4.2vw,56px);line-height:1.08;letter-spacing:-.015em">Two worries, one small hook.</h2>
+</div>
+<div style="display:flex;flex-wrap:wrap;gap:24px">
+<div style="flex:1 1 300px;min-width:0;background:#8D9FB5;color:#1D2B48;border-radius:28px;padding:36px;display:flex;flex-direction:column;gap:16px">
+<div style="width:56px;height:56px;border-radius:50%;background:#F7F2E9;display:flex;align-items:center;justify-content:center"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#1D2B48" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l1.8 5.2L19 10l-5.2 1.8L12 17l-1.8-5.2L5 10l5.2-1.8z"></path><path d="M19 17v4M17 19h4"></path></svg></div>
+<h3 style="font-size:30px;line-height:1.1">Off the floor, off your mind.</h3>
+<p style="margin:0;font-size:18px">Café floors, train carriages, public restrooms. Hang your bag up and it never touches the ground, so the dirt stays out of your bag and out of your home.</p>
+</div>
+<div style="flex:1 1 300px;min-width:0;background:#1D2B48;color:#F7F2E9;border-radius:28px;padding:36px;display:flex;flex-direction:column;gap:16px">
+<div style="width:56px;height:56px;border-radius:50%;background:#F2D56B;display:flex;align-items:center;justify-content:center"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#1D2B48" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 12s4-7 10-7 10 7 10 7-4 7-10 7S2 12 2 12z"></path><circle cx="12" cy="12" r="3"></circle></svg></div>
+<h3 style="font-size:30px;line-height:1.1;color:#F2D56B">Always in sight.</h3>
+<p style="margin:0;font-size:18px">A bag on a hook in front of you is a bag you can see. No more feeling for a strap under the chair, and fewer chances for it to walk off without you.</p>
+</div>
+<div style="flex:1 1 300px;min-width:0;background:#F2D56B;color:#1D2B48;border-radius:28px;padding:36px;display:flex;flex-direction:column;gap:16px">
+<div style="width:56px;height:56px;border-radius:50%;background:#F7F2E9;display:flex;align-items:center;justify-content:center"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#1D2B48" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 20s-7-4.4-7-10a4 4 0 0 1 7-2.5A4 4 0 0 1 19 10c0 5.6-7 10-7 10z"></path></svg></div>
+<h3 style="font-size:30px;line-height:1.1">A little bit of joy.</h3>
+<p style="margin:0;font-size:18px">Every Zippa has a cute cover over the suction cup, so it looks like an accessory instead of a gadget. Pick a favourite, or collect them all.</p>
+</div>
+</div>
+</div>
+</section>
+
+<section id="how" style="padding:80px 24px">
+<div style="max-width:1200px;margin:0 auto;background:#D8C7AD;border-radius:40px;padding:64px 48px;display:flex;flex-direction:column;gap:48px">
+<div style="display:flex;flex-direction:column;gap:14px;max-width:720px">
+<p style="margin:0;font-size:14px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:#1D2B48">How it works</p>
+<h2 style="font-size:clamp(34px,4.2vw,56px);line-height:1.08;letter-spacing:-.015em">Three steps, no tools.</h2>
+</div>
+<div style="display:flex;flex-wrap:wrap;gap:36px 40px">
+<div style="flex:1 1 260px;min-width:0;display:flex;flex-direction:column;gap:12px">
+<span class="serif" style="font-size:72px;line-height:1;font-weight:700;color:#F7F2E9">1</span>
+<h3 style="font-size:28px">Press</h3>
+<p style="margin:0;font-size:18px">Pick a clean, smooth spot on a table or wall and press Zippa firmly on.</p>
+</div>
+<div style="flex:1 1 260px;min-width:0;display:flex;flex-direction:column;gap:12px">
+<span class="serif" style="font-size:72px;line-height:1;font-weight:700;color:#F7F2E9">2</span>
+<h3 style="font-size:28px">Hang</h3>
+<p style="margin:0;font-size:18px">Hang your bag on the hook. It stays off the floor and right where you can see it.</p>
+</div>
+<div style="flex:1 1 260px;min-width:0;display:flex;flex-direction:column;gap:12px">
+<span class="serif" style="font-size:72px;line-height:1;font-weight:700;color:#F7F2E9">3</span>
+<h3 style="font-size:28px">Pack</h3>
+<p style="margin:0;font-size:18px">Release the suction and slip Zippa into your pocket or bag. Off you go.</p>
+</div>
+</div>
+<p style="margin:0;font-size:15px;color:#1D2B48">Works best on clean, smooth surfaces. [Add your tested weight limit and surface guidance here.]</p>
+</div>
+</section>
+
+<section id="designs" style="padding:40px 24px 96px">
+<div style="max-width:1200px;margin:0 auto;display:flex;flex-direction:column;gap:48px">
+<div style="display:flex;flex-direction:column;gap:14px;max-width:720px">
+<p style="margin:0;font-size:14px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:#4D576C">The collection</p>
+<h2 style="font-size:clamp(34px,4.2vw,56px);line-height:1.08;letter-spacing:-.015em">Pick your Zippa.</h2>
+<p style="margin:0;font-size:20px;color:#4D576C">Six covers to start. Same hook, different personality.</p>
+</div>
+<div style="display:flex;flex-wrap:wrap;gap:28px">
+
+<div class="card" style="flex:1 1 300px;min-width:0;background:#F7F2E9;border:1.5px solid #D8C7AD;border-radius:28px;overflow:hidden;display:flex;flex-direction:column">
+<div style="background:rgba(216,199,173,.5);padding:28px;display:flex;justify-content:center">
+<svg viewBox="0 0 120 150" role="img" aria-label="Daisy Chain Zippa cover" style="width:100%;max-width:190px;height:auto">
+<path d="M60 100 V124 a11 11 0 0 0 22 0 V116" fill="none" stroke="#1D2B48" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"></path>
+<g class="disc">
+<circle cx="60" cy="62" r="52" fill="#F7F2E9" fill-opacity=".7" stroke="#F7F2E9" stroke-width="2"></circle>
+<circle cx="60" cy="62" r="40" fill="#8D9FB5"></circle>
+<g fill="#F7F2E9">
+<ellipse cx="60" cy="46" rx="6" ry="12"></ellipse>
+<ellipse cx="60" cy="46" rx="6" ry="12" transform="rotate(45 60 62)"></ellipse>
+<ellipse cx="60" cy="46" rx="6" ry="12" transform="rotate(90 60 62)"></ellipse>
+<ellipse cx="60" cy="46" rx="6" ry="12" transform="rotate(135 60 62)"></ellipse>
+<ellipse cx="60" cy="46" rx="6" ry="12" transform="rotate(180 60 62)"></ellipse>
+<ellipse cx="60" cy="46" rx="6" ry="12" transform="rotate(225 60 62)"></ellipse>
+<ellipse cx="60" cy="46" rx="6" ry="12" transform="rotate(270 60 62)"></ellipse>
+<ellipse cx="60" cy="46" rx="6" ry="12" transform="rotate(315 60 62)"></ellipse>
+</g>
+<circle cx="60" cy="62" r="7" fill="#F2D56B"></circle>
+</g>
+</svg>
+</div>
+<div style="padding:24px 28px 28px;display:flex;flex-direction:column;gap:10px">
+<h3 style="font-size:26px">Daisy Chain</h3>
+<p style="margin:0;color:#4D576C">Dusty blue with a ring of ivory petals.</p>
+<div style="display:flex;align-items:center;justify-content:space-between;gap:12px;margin-top:8px">
+<span class="serif" style="font-size:24px;font-weight:600">£[00.00]</span>
+<a class="btn" href="#designs" data-shop target="_blank" rel="noopener" style="display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:0 24px;border-radius:999px;background:#1D2B48;color:#F7F2E9;font-weight:700;font-size:16px;text-decoration:none">Add to basket</a>
+</div>
+</div>
+</div>
+
+<div class="card" style="flex:1 1 300px;min-width:0;background:#F7F2E9;border:1.5px solid #D8C7AD;border-radius:28px;overflow:hidden;display:flex;flex-direction:column">
+<div style="background:rgba(216,199,173,.5);padding:28px;display:flex;justify-content:center">
+<svg viewBox="0 0 120 150" role="img" aria-label="Night Sky Zippa cover" style="width:100%;max-width:190px;height:auto">
+<path d="M60 100 V124 a11 11 0 0 0 22 0 V116" fill="none" stroke="#1D2B48" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"></path>
+<g class="disc">
+<circle cx="60" cy="62" r="52" fill="#F7F2E9" fill-opacity=".7" stroke="#F7F2E9" stroke-width="2"></circle>
+<circle cx="60" cy="62" r="40" fill="#1D2B48"></circle>
+<circle cx="56" cy="60" r="17" fill="#C5A76B"></circle>
+<circle cx="64" cy="55" r="15" fill="#1D2B48"></circle>
+<path d="M80 47 L81.5 50.5 L85 52 L81.5 53.5 L80 57 L78.5 53.5 L75 52 L78.5 50.5Z" fill="#F2D56B"></path>
+<path d="M76 76 L77.2 78.8 L80 80 L77.2 81.2 L76 84 L74.8 81.2 L72 80 L74.8 78.8Z" fill="#F2D56B"></path>
+</g>
+</svg>
+</div>
+<div style="padding:24px 28px 28px;display:flex;flex-direction:column;gap:10px">
+<h3 style="font-size:26px">Night Sky</h3>
+<p style="margin:0;color:#4D576C">Midnight with a golden crescent and stars.</p>
+<div style="display:flex;align-items:center;justify-content:space-between;gap:12px;margin-top:8px">
+<span class="serif" style="font-size:24px;font-weight:600">£[00.00]</span>
+<a class="btn" href="#designs" data-shop target="_blank" rel="noopener" style="display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:0 24px;border-radius:999px;background:#1D2B48;color:#F7F2E9;font-weight:700;font-size:16px;text-decoration:none">Add to basket</a>
+</div>
+</div>
+</div>
+
+<div class="card" style="flex:1 1 300px;min-width:0;background:#F7F2E9;border:1.5px solid #D8C7AD;border-radius:28px;overflow:hidden;display:flex;flex-direction:column">
+<div style="background:rgba(216,199,173,.5);padding:28px;display:flex;justify-content:center">
+<svg viewBox="0 0 120 150" role="img" aria-label="Sunny Side Zippa cover" style="width:100%;max-width:190px;height:auto">
+<path d="M60 100 V124 a11 11 0 0 0 22 0 V116" fill="none" stroke="#1D2B48" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"></path>
+<g class="disc">
+<circle cx="60" cy="62" r="52" fill="#F7F2E9" fill-opacity=".7" stroke="#F7F2E9" stroke-width="2"></circle>
+<circle cx="60" cy="62" r="40" fill="#F2D56B"></circle>
+<g stroke="#C5A76B" stroke-width="4" stroke-linecap="round">
+<line x1="60" y1="30" x2="60" y2="40"></line>
+<line x1="60" y1="30" x2="60" y2="40" transform="rotate(45 60 62)"></line>
+<line x1="60" y1="30" x2="60" y2="40" transform="rotate(90 60 62)"></line>
+<line x1="60" y1="30" x2="60" y2="40" transform="rotate(135 60 62)"></line>
+<line x1="60" y1="30" x2="60" y2="40" transform="rotate(180 60 62)"></line>
+<line x1="60" y1="30" x2="60" y2="40" transform="rotate(225 60 62)"></line>
+<line x1="60" y1="30" x2="60" y2="40" transform="rotate(270 60 62)"></line>
+<line x1="60" y1="30" x2="60" y2="40" transform="rotate(315 60 62)"></line>
+</g>
+<circle cx="60" cy="62" r="16" fill="#F7F2E9"></circle>
+<circle cx="54" cy="60" r="2" fill="#1D2B48"></circle><circle cx="66" cy="60" r="2" fill="#1D2B48"></circle>
+<path d="M54 67 Q60 72 66 67" fill="none" stroke="#1D2B48" stroke-width="2" stroke-linecap="round"></path>
+</g>
+</svg>
+</div>
+<div style="padding:24px 28px 28px;display:flex;flex-direction:column;gap:10px">
+<h3 style="font-size:26px">Sunny Side</h3>
+<p style="margin:0;color:#4D576C">A smiling sun for grey commutes.</p>
+<div style="display:flex;align-items:center;justify-content:space-between;gap:12px;margin-top:8px">
+<span class="serif" style="font-size:24px;font-weight:600">£[00.00]</span>
+<a class="btn" href="#designs" data-shop target="_blank" rel="noopener" style="display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:0 24px;border-radius:999px;background:#1D2B48;color:#F7F2E9;font-weight:700;font-size:16px;text-decoration:none">Add to basket</a>
+</div>
+</div>
+</div>
+
+<div class="card" style="flex:1 1 300px;min-width:0;background:#F7F2E9;border:1.5px solid #D8C7AD;border-radius:28px;overflow:hidden;display:flex;flex-direction:column">
+<div style="background:rgba(216,199,173,.5);padding:28px;display:flex;justify-content:center">
+<svg viewBox="0 0 120 150" role="img" aria-label="Lemon Drop Zippa cover" style="width:100%;max-width:190px;height:auto">
+<path d="M60 100 V124 a11 11 0 0 0 22 0 V116" fill="none" stroke="#1D2B48" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"></path>
+<g class="disc">
+<circle cx="60" cy="62" r="52" fill="#F7F2E9" fill-opacity=".7" stroke="#F7F2E9" stroke-width="2"></circle>
+<circle cx="60" cy="62" r="40" fill="#F7F2E9" stroke="#D8C7AD" stroke-width="2"></circle>
+<circle cx="60" cy="62" r="26" fill="#F2D56B" stroke="#C5A76B" stroke-width="3"></circle>
+<g stroke="#F7F2E9" stroke-width="3" stroke-linecap="round">
+<line x1="60" y1="44" x2="60" y2="80"></line>
+<line x1="60" y1="44" x2="60" y2="80" transform="rotate(60 60 62)"></line>
+<line x1="60" y1="44" x2="60" y2="80" transform="rotate(120 60 62)"></line>
+</g>
+<circle cx="60" cy="62" r="3.5" fill="#F7F2E9"></circle>
+</g>
+</svg>
+</div>
+<div style="padding:24px 28px 28px;display:flex;flex-direction:column;gap:10px">
+<h3 style="font-size:26px">Lemon Drop</h3>
+<p style="margin:0;color:#4D576C">A zesty slice on warm ivory.</p>
+<div style="display:flex;align-items:center;justify-content:space-between;gap:12px;margin-top:8px">
+<span class="serif" style="font-size:24px;font-weight:600">£[00.00]</span>
+<a class="btn" href="#designs" data-shop target="_blank" rel="noopener" style="display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:0 24px;border-radius:999px;background:#1D2B48;color:#F7F2E9;font-weight:700;font-size:16px;text-decoration:none">Add to basket</a>
+</div>
+</div>
+</div>
+
+<div class="card" style="flex:1 1 300px;min-width:0;background:#F7F2E9;border:1.5px solid #D8C7AD;border-radius:28px;overflow:hidden;display:flex;flex-direction:column">
+<div style="background:rgba(216,199,173,.5);padding:28px;display:flex;justify-content:center">
+<svg viewBox="0 0 120 150" role="img" aria-label="Sea Breeze Zippa cover" style="width:100%;max-width:190px;height:auto">
+<defs><clipPath id="cpSea"><circle cx="60" cy="62" r="40"></circle></clipPath></defs>
+<path d="M60 100 V124 a11 11 0 0 0 22 0 V116" fill="none" stroke="#1D2B48" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"></path>
+<g class="disc">
+<circle cx="60" cy="62" r="52" fill="#F7F2E9" fill-opacity=".7" stroke="#F7F2E9" stroke-width="2"></circle>
+<g clip-path="url(#cpSea)">
+<rect x="20" y="22" width="80" height="80" fill="#D8C7AD"></rect>
+<g fill="none" stroke="#8D9FB5" stroke-width="5" stroke-linecap="round">
+<path d="M4 44 q10 -9 20 0 t20 0 t20 0 t20 0 t20 0 t20 0"></path>
+<path d="M14 58 q10 -9 20 0 t20 0 t20 0 t20 0 t20 0"></path>
+<path d="M4 72 q10 -9 20 0 t20 0 t20 0 t20 0 t20 0 t20 0"></path>
+<path d="M14 86 q10 -9 20 0 t20 0 t20 0 t20 0 t20 0"></path>
+</g>
+</g>
+</g>
+</svg>
+</div>
+<div style="padding:24px 28px 28px;display:flex;flex-direction:column;gap:10px">
+<h3 style="font-size:26px">Sea Breeze</h3>
+<p style="margin:0;color:#4D576C">Soft waves in champagne and blue.</p>
+<div style="display:flex;align-items:center;justify-content:space-between;gap:12px;margin-top:8px">
+<span class="serif" style="font-size:24px;font-weight:600">£[00.00]</span>
+<a class="btn" href="#designs" data-shop target="_blank" rel="noopener" style="display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:0 24px;border-radius:999px;background:#1D2B48;color:#F7F2E9;font-weight:700;font-size:16px;text-decoration:none">Add to basket</a>
+</div>
+</div>
+</div>
+
+<div class="card" style="flex:1 1 300px;min-width:0;background:#F7F2E9;border:1.5px solid #D8C7AD;border-radius:28px;overflow:hidden;display:flex;flex-direction:column">
+<div style="background:rgba(216,199,173,.5);padding:28px;display:flex;justify-content:center">
+<svg viewBox="0 0 120 150" role="img" aria-label="Buttercup Zippa cover" style="width:100%;max-width:190px;height:auto">
+<path d="M60 100 V124 a11 11 0 0 0 22 0 V116" fill="none" stroke="#1D2B48" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"></path>
+<g class="disc">
+<circle cx="60" cy="62" r="52" fill="#F7F2E9" fill-opacity=".7" stroke="#F7F2E9" stroke-width="2"></circle>
+<circle cx="60" cy="62" r="40" fill="#1D2B48"></circle>
+<circle cx="60" cy="51" r="9" fill="#F2D56B"></circle><circle cx="70.5" cy="58.6" r="9" fill="#F2D56B"></circle><circle cx="66.5" cy="70.9" r="9" fill="#F2D56B"></circle><circle cx="53.5" cy="70.9" r="9" fill="#F2D56B"></circle><circle cx="49.5" cy="58.6" r="9" fill="#F2D56B"></circle>
+<circle cx="60" cy="62" r="5" fill="#C5A76B"></circle>
+</g>
+</svg>
+</div>
+<div style="padding:24px 28px 28px;display:flex;flex-direction:column;gap:10px">
+<h3 style="font-size:26px">Buttercup</h3>
+<p style="margin:0;color:#4D576C">Butter-yellow blooms on midnight.</p>
+<div style="display:flex;align-items:center;justify-content:space-between;gap:12px;margin-top:8px">
+<span class="serif" style="font-size:24px;font-weight:600">£[00.00]</span>
+<a class="btn" href="#designs" data-shop target="_blank" rel="noopener" style="display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:0 24px;border-radius:999px;background:#1D2B48;color:#F7F2E9;font-weight:700;font-size:16px;text-decoration:none">Add to basket</a>
+</div>
+</div>
+</div>
+
+</div>
+</div>
+</section>
+
+<section style="background:#1D2B48;color:#F7F2E9;padding:88px 24px">
+<div style="max-width:1200px;margin:0 auto;display:flex;flex-direction:column;gap:36px">
+<div style="display:flex;flex-direction:column;gap:14px;max-width:760px">
+<p style="margin:0;font-size:14px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:#D8C7AD">Made for real life</p>
+<h2 style="font-size:clamp(34px,4.2vw,56px);line-height:1.08;letter-spacing:-.015em">Wherever the floor isn't an option.</h2>
+<p style="margin:0;font-size:20px;color:#D8C7AD">Made for the commute, the coffee date and the long-haul holiday.</p>
+</div>
+<ul style="list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;gap:14px">
+<li class="chip" style="padding:14px 26px;border-radius:999px;background:#8D9FB5;color:#1D2B48;font-weight:700;font-size:18px">Café tables</li>
+<li class="chip" style="padding:14px 26px;border-radius:999px;background:#8D9FB5;color:#1D2B48;font-weight:700;font-size:18px">Restaurants and bars</li>
+<li class="chip" style="padding:14px 26px;border-radius:999px;background:#8D9FB5;color:#1D2B48;font-weight:700;font-size:18px">Trains and planes</li>
+<li class="chip" style="padding:14px 26px;border-radius:999px;background:#8D9FB5;color:#1D2B48;font-weight:700;font-size:18px">Office desks</li>
+<li class="chip" style="padding:14px 26px;border-radius:999px;background:#8D9FB5;color:#1D2B48;font-weight:700;font-size:18px">Public restrooms</li>
+<li class="chip" style="padding:14px 26px;border-radius:999px;background:#8D9FB5;color:#1D2B48;font-weight:700;font-size:18px">Hotel walls</li>
+</ul>
+</div>
+</section>
+
+<section style="padding:96px 24px">
+<div style="max-width:1200px;margin:0 auto;display:flex;flex-direction:column;gap:48px">
+<div style="display:flex;flex-wrap:wrap;align-items:flex-end;justify-content:space-between;gap:20px">
+<div style="display:flex;flex-direction:column;gap:14px;max-width:720px">
+<p style="margin:0;font-size:14px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:#4D576C">Reviews</p>
+<h2 style="font-size:clamp(34px,4.2vw,56px);line-height:1.08;letter-spacing:-.015em">What customers say.</h2>
+</div>
+<a class="btn" href="reviews.html" style="display:inline-flex;align-items:center;justify-content:center;min-height:52px;padding:0 28px;border-radius:999px;border:2px solid #1D2B48;color:#1D2B48;font-weight:700;text-decoration:none">Read all reviews</a>
+</div>
+<div style="display:flex;flex-wrap:wrap;gap:24px">
+<figure style="flex:1 1 300px;min-width:0;margin:0;background:rgba(216,199,173,.45);border-radius:28px;padding:32px;display:flex;flex-direction:column;gap:18px">
+<div role="img" aria-label="5 out of 5 stars" style="display:flex;gap:2px">
+<svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2l2.9 6.3 6.9.7-5.2 4.6 1.5 6.8L12 17l-6.1 3.4 1.5-6.8L2.2 9l6.9-.7z" fill="#C5A76B"></path></svg><svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2l2.9 6.3 6.9.7-5.2 4.6 1.5 6.8L12 17l-6.1 3.4 1.5-6.8L2.2 9l6.9-.7z" fill="#C5A76B"></path></svg><svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2l2.9 6.3 6.9.7-5.2 4.6 1.5 6.8L12 17l-6.1 3.4 1.5-6.8L2.2 9l6.9-.7z" fill="#C5A76B"></path></svg><svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2l2.9 6.3 6.9.7-5.2 4.6 1.5 6.8L12 17l-6.1 3.4 1.5-6.8L2.2 9l6.9-.7z" fill="#C5A76B"></path></svg><svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2l2.9 6.3 6.9.7-5.2 4.6 1.5 6.8L12 17l-6.1 3.4 1.5-6.8L2.2 9l6.9-.7z" fill="#C5A76B"></path></svg>
+</div>
+<blockquote class="serif" style="margin:0;font-size:22px;line-height:1.35">I used to balance my bag on my knee on the train. Now it hangs in front of me and I can finally eat my lunch in peace.</blockquote>
+<figcaption style="font-size:15px;color:#4D576C;display:flex;flex-wrap:wrap;align-items:center;gap:10px"><span style="padding:3px 10px;border-radius:999px;background:#8D9FB5;color:#1D2B48;font-weight:700;font-size:12px;letter-spacing:.06em;text-transform:uppercase">Sample</span>[First name], [Town]</figcaption>
+</figure>
+<figure style="flex:1 1 300px;min-width:0;margin:0;background:rgba(141,159,181,.4);border-radius:28px;padding:32px;display:flex;flex-direction:column;gap:18px">
+<div role="img" aria-label="5 out of 5 stars" style="display:flex;gap:2px">
+<svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2l2.9 6.3 6.9.7-5.2 4.6 1.5 6.8L12 17l-6.1 3.4 1.5-6.8L2.2 9l6.9-.7z" fill="#1D2B48"></path></svg><svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2l2.9 6.3 6.9.7-5.2 4.6 1.5 6.8L12 17l-6.1 3.4 1.5-6.8L2.2 9l6.9-.7z" fill="#1D2B48"></path></svg><svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2l2.9 6.3 6.9.7-5.2 4.6 1.5 6.8L12 17l-6.1 3.4 1.5-6.8L2.2 9l6.9-.7z" fill="#1D2B48"></path></svg><svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2l2.9 6.3 6.9.7-5.2 4.6 1.5 6.8L12 17l-6.1 3.4 1.5-6.8L2.2 9l6.9-.7z" fill="#1D2B48"></path></svg><svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2l2.9 6.3 6.9.7-5.2 4.6 1.5 6.8L12 17l-6.1 3.4 1.5-6.8L2.2 9l6.9-.7z" fill="#1D2B48"></path></svg>
+</div>
+<blockquote class="serif" style="margin:0;font-size:22px;line-height:1.35">Brilliant in airport lounges and restaurants abroad. I can see my bag the whole meal, which puts my mind at rest.</blockquote>
+<figcaption style="font-size:15px;color:#1D2B48;display:flex;flex-wrap:wrap;align-items:center;gap:10px"><span style="padding:3px 10px;border-radius:999px;background:#F7F2E9;color:#1D2B48;font-weight:700;font-size:12px;letter-spacing:.06em;text-transform:uppercase">Sample</span>[First name], [Town]</figcaption>
+</figure>
+<figure style="flex:1 1 300px;min-width:0;margin:0;background:rgba(242,213,107,.5);border-radius:28px;padding:32px;display:flex;flex-direction:column;gap:18px">
+<div role="img" aria-label="5 out of 5 stars" style="display:flex;gap:2px">
+<svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2l2.9 6.3 6.9.7-5.2 4.6 1.5 6.8L12 17l-6.1 3.4 1.5-6.8L2.2 9l6.9-.7z" fill="#1D2B48"></path></svg><svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2l2.9 6.3 6.9.7-5.2 4.6 1.5 6.8L12 17l-6.1 3.4 1.5-6.8L2.2 9l6.9-.7z" fill="#1D2B48"></path></svg><svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2l2.9 6.3 6.9.7-5.2 4.6 1.5 6.8L12 17l-6.1 3.4 1.5-6.8L2.2 9l6.9-.7z" fill="#1D2B48"></path></svg><svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2l2.9 6.3 6.9.7-5.2 4.6 1.5 6.8L12 17l-6.1 3.4 1.5-6.8L2.2 9l6.9-.7z" fill="#1D2B48"></path></svg><svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2l2.9 6.3 6.9.7-5.2 4.6 1.5 6.8L12 17l-6.1 3.4 1.5-6.8L2.2 9l6.9-.7z" fill="#1D2B48"></path></svg>
+</div>
+<blockquote class="serif" style="margin:0;font-size:22px;line-height:1.35">Bought one for my mum for her birthday. She uses it on every outing and loves the design.</blockquote>
+<figcaption style="font-size:15px;color:#1D2B48;display:flex;flex-wrap:wrap;align-items:center;gap:10px"><span style="padding:3px 10px;border-radius:999px;background:#F7F2E9;color:#1D2B48;font-weight:700;font-size:12px;letter-spacing:.06em;text-transform:uppercase">Sample</span>[First name], [Town]</figcaption>
+</figure>
+</div>
+</div>
+</section>
+
+<section style="background:#F2D56B;padding:88px 24px">
+<div style="max-width:1200px;margin:0 auto;display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:32px">
+<div style="flex:1 1 420px;min-width:0;display:flex;flex-direction:column;gap:12px">
+<h2 style="font-size:clamp(36px,4.6vw,64px);line-height:1.05;letter-spacing:-.015em">Find your Zippa.</h2>
+<p style="margin:0;font-size:20px;max-width:520px">Hang it. See it. Keep it. Choose a cover you love and take it everywhere.</p>
+</div>
+<a class="btn" href="#designs" style="display:inline-flex;align-items:center;justify-content:center;min-height:58px;padding:0 40px;border-radius:999px;background:#1D2B48;color:#F7F2E9;font-weight:700;font-size:18px;text-decoration:none">Shop designs</a>
+</div>
+</section>
+
+<footer style="background:#1D2B48;color:#F7F2E9;padding:64px 24px 40px">
+<div style="max-width:1200px;margin:0 auto;display:flex;flex-direction:column;gap:40px">
+<div style="display:flex;flex-wrap:wrap;justify-content:space-between;gap:36px">
+<div style="flex:1 1 280px;min-width:0;display:flex;flex-direction:column;gap:12px">
+<div style="background:#F7F2E9;border-radius:22px;padding:14px 22px;width:fit-content"><img src="logo-full.png" alt="Zippa" style="display:block;height:72px;width:auto"></div>
+<p style="margin:0;color:#D8C7AD;max-width:320px">Portable suction bag hooks with cute covers. Hang it. See it. Keep it.</p>
+</div>
+<div style="display:flex;flex-wrap:wrap;gap:48px">
+<div style="display:flex;flex-direction:column;gap:10px">
+<span style="font-size:14px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:#D8C7AD">Explore</span>
+<a href="#designs" style="text-decoration:none">Designs</a>
+<a href="#how" style="text-decoration:none">How it works</a>
+<a href="reviews.html" style="text-decoration:none">Reviews</a>
+</div>
+<div style="display:flex;flex-direction:column;gap:10px">
+<span style="font-size:14px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:#D8C7AD">Help</span>
+<span>[Contact email]</span>
+<span>[Delivery and returns]</span>
+<span>[Privacy policy]</span>
+</div>
+</div>
+</div>
+<p style="margin:0;padding-top:24px;border-top:1px solid rgba(216,199,173,.35);font-size:14px;color:#D8C7AD">© Zippa. All rights reserved.</p>
+</div>
+</footer>
+
+</div>
+<script>
+// Set this to your Young Enterprise trading site link, for example "https://..."
+var SHOP_URL = "";
+document.querySelectorAll("a[data-shop]").forEach(function (a) {
+  if (SHOP_URL) { a.href = SHOP_URL; } else { a.removeAttribute("target"); a.removeAttribute("rel"); }
+});
+</script>
+</body>
+</html>
